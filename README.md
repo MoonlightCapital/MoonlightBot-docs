@@ -66,7 +66,7 @@ To set up permissions properly, please follow the [Permission Tutorial](start-up
 ## Logging
 
 {% hint style="success" %}
-A new log editor that features selectable options from drop-down menus (instead of copy-pasting values from this page) has been introduced in version 4.9.0, currently available on [MoonlightBot beta](/support/beta.md).
+A new log editor that features selectable options from drop-down menus (instead of copy-pasting values from the list of log names) has been introduced in version 4.9.0, currently available on [MoonlightBot beta](/support/beta.md).
 {% endhint %}
 
 MoonlightBot offers highly granular logging, and can log all kinds of actions to one or more channels. To enable and configure logging for a specific channel, use the command
